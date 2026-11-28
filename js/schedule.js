@@ -511,9 +511,9 @@ async function init() {
     writeCache(fresh.text);
     // Only re-render if something actually changed (or there was nothing on screen)
     if (!hadCache || fresh.text !== cachedText) {
-      setRows(fresh.rows);
-      renderSchedule(hadCache ? { autoScroll: false } : { smooth: false });
-    }
+		setRows(fresh.rows);
+		renderSchedule({ smooth: false });
+	}
   } catch (err) {
     console.error("Schedule load error:", err);
     if (!hadCache) {
