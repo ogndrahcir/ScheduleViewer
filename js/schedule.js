@@ -65,16 +65,13 @@ const hostLinks = {
   "anarchy": "https://twitch.tv/anarchyasf",
   "quacksilver": "https://twitch.tv/QuacksilverPlays",
   "ateatree": "https://twitch.tv/ateatree",
-  "helix": "https://twitch.tv/Helix13_",
+  "raven": "https://twitch.tv/raventually",
   "ambercyprian": "https://twitch.tv/AmberCyprian",
   "queuety": "https://twitch.tv/Queuety",
   "skybilz": "https://twitch.tv/Skybilz",
   "ecdycis": "https://twitch.tv/Ecdycis",
-  "ozmourn": "https://twitch.tv/Ozmourn",
-  "swooce": "https://twitch.tv/swooce19",
   "jyggy": "https://twitch.tv/jyggy",
-  "churchnsarge": "https://twitch.tv/ChurchnSarge",
-  "sparkle": "https://twitch.tv/Sparkle"
+  "churchnsarge": "https://twitch.tv/ChurchnSarge"
 };
 
 // -------------------------------------------------------------
